@@ -13,6 +13,10 @@ CIN and LLPIN numbers are used to identify companies and Limited Liability Partn
 ## Features
 Mixed bulk input, per-line errors and warnings, CIN decoding, duplicate flags, 5,000-line limit, summary counts, copy, CSV export, responsive layout.
 
+## Project Preview
+
+![CIN & LLPIN Checker Preview](cin-checker-preview.png)
+
 ## Stack and architecture
 HTML, CSS, vanilla JavaScript. No backend or build step: all checks run in the browser and input is not sent anywhere (only the web font is loaded from Google).
 Input → `validateBatch` → `validateOne` → `checkCin` / `checkLlpin` → result objects → `render`.
