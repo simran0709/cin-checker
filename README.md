@@ -1,6 +1,15 @@
 # CIN & LLPIN Checker
 Bulk format checker and decoder for Indian company (CIN) and LLP (LLPIN) numbers. **It does not verify registration with MCA.**
 
+
+**Live Demo:** [Open CIN & LLPIN Checker](https://simran0709.github.io/cin-checker/)
+
+**GitHub Repository:** [View Source Code](https://github.com/simran0709/cin-checker)
+
+## Why this project?
+
+CIN and LLPIN numbers are used to identify companies and Limited Liability Partnerships in India. Checking multiple numbers manually can take time. This project makes the process easier by validating multiple entries together, identifying formatting errors, detecting duplicates and decoding CIN details.
+
 ## Features
 Mixed bulk input, per-line errors and warnings, CIN decoding, duplicate flags, 5,000-line limit, summary counts, copy, CSV export, responsive layout.
 
