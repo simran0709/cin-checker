@@ -1,0 +1,132 @@
+I want you to take responsibility for completing the entire FileSure CIN & LLPIN Checker project from start to finish.
+
+Do not stop after research or architecture, and do not keep asking me for permission at every stage. Make sensible engineering decisions, explain important decisions briefly, and proceed with implementation.
+
+### Complete tasks in this order:
+
+**1. Research**
+- Verify CIN and LLPIN structures using reliable sources.
+- Research listing codes, ROC/state codes, company classifications, industry codes and incorporation year.
+- Document uncertain or undocumented rules.
+- Never invent official validation rules.
+
+**2. Architecture**
+- Choose the simplest reliable architecture.
+- Prefer HTML, CSS and vanilla JavaScript.
+- Create a modular, maintainable project structure.
+
+**3. Complete application**
+Build a premium, professional FileSure-style web application with:
+- Multiple CIN and LLPIN inputs, one per line.
+- Automatic CIN/LLPIN detection.
+- Individual validation.
+- Exact error explanations.
+- State and ROC information where applicable.
+- Incorporation year.
+- Company type.
+- Listed/unlisted status.
+- Industry code.
+- Valid and invalid summary cards.
+- Copy results.
+- CSV export.
+- Clear and sample input buttons.
+- Duplicate handling.
+- Responsive mobile and desktop design.
+- Proper empty, error and large-input states.
+
+**4. Validation quality**
+- Separate format validation from field validation.
+- Do not reject unfamiliar but structurally valid industry codes without explanation.
+- Handle ROC codes separately from state codes.
+- Normalize lowercase and whitespace.
+- Handle LLPIN normalization carefully.
+- Display warnings separately from errors.
+- Never claim actual MCA registration verification without an official data connection.
+
+**5. Testing**
+Create comprehensive test cases and test the application.
+Include valid examples, invalid examples, unusual combinations, incorrect lengths, unsupported codes, duplicate inputs, empty input and large input lists.
+
+Fix all discovered bugs before considering the application complete.
+
+**6. UI/UX**
+Make it look like a real financial/legal SaaS product:
+- Premium, minimal interface.
+- Professional typography.
+- Excellent spacing.
+- Consistent colours.
+- Clean results table.
+- Clear visual hierarchy.
+- Mobile-first responsive behaviour.
+- Accessible controls.
+- No unnecessary animations or clutter.
+
+**7. Documentation**
+Create a complete README.md containing:
+- Project overview.
+- Features.
+- Technology stack.
+- Architecture.
+- Validation methodology.
+- CIN/LLPIN format explanation.
+- Research references.
+- Installation instructions.
+- Testing instructions.
+- Deployment instructions.
+- Known limitations.
+
+**8. GitHub and deployment**
+Prepare the project for a public GitHub repository and free hosting.
+
+Provide:
+- Exact Git commands.
+- Repository structure.
+- Deployment instructions.
+- Production build verification.
+- Public URL verification steps.
+
+Do not claim that deployment or GitHub publishing has succeeded unless it has actually been completed. If you cannot access my accounts, prepare everything and give me the exact steps to finish it.
+
+**9. AI documentation**
+Keep the genuine AI conversation available for export. Do not fabricate or rewrite conversation history. Explain how to export it into the required ai-chats folder.
+
+**10. Final interview preparation**
+After completing everything, explain:
+- How the application works.
+- How the validation engine works.
+- How the frontend processes inputs.
+- Why the architecture was selected.
+- Important technical decisions.
+- Edge cases and limitations.
+- How to demonstrate the application.
+- Potential questions FileSure's engineering team may ask.
+
+### Important working instructions
+
+- Work independently and complete all possible tasks.
+- Do not provide only sample code or pseudocode.
+- Generate complete, working files.
+- Do not leave essential features unfinished.
+- Run tests and fix bugs.
+- Review your own implementation critically.
+- Do not blindly trust your initial research.
+- Verify technical claims and cite sources.
+- Prioritize correctness, professional presentation and usability.
+
+### Final deliverables
+
+I expect:
+1. Complete working source code.
+2. All project files organised properly.
+3. Tested validation engine.
+4. Professional responsive interface.
+5. Complete README.
+6. Test cases and results.
+7. GitHub publishing instructions.
+8. Free deployment instructions.
+9. Final project review against FileSure's evaluation criteria.
+10. Interview preparation notes.
+
+The goal is to deliver a project that can impress FileSure's engineering team and that I can confidently explain and modify during a live technical interview.
+
+Start now and continue until all deliverables are ready. If something requires my account access or an action you cannot perform, clearly identify that final action instead of pretending it is completed.

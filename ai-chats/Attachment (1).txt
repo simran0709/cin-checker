@@ -1,0 +1,217 @@
+I have received a technical take-home assignment from FileSure (filesure.in) as part of their internship recruitment process.
+
+I need to build a professional **CIN & LLPIN Checker** web application.
+
+Act as a senior full-stack developer, software architect, UI/UX designer and code reviewer. Help me build a complete, working, production-quality application that I can confidently demonstrate in a technical interview.
+
+## 1. Project Requirements
+
+Build a responsive web application where users can paste multiple Indian company CINs and LLPINs, one per line, and receive individual validation results.
+
+For every entry, display:
+
+- Whether it is valid or invalid.
+- Exact reason if invalid.
+- Whether it is a Company or LLP.
+- Listed or Unlisted status (where applicable).
+- State name.
+- Year of incorporation.
+- Company type (Public, Private, One Person Company, Government Company, etc.).
+- Industry/activity code (for CIN).
+
+## 2. Research Before Coding
+
+Research the official structure and validation rules of Indian CIN and LLPIN.
+
+Use reliable sources, preferably Ministry of Corporate Affairs (MCA) documentation and official government sources.
+
+Understand:
+- CIN structure and all 21 character positions.
+- Listing status codes.
+- Industry/activity codes.
+- Indian state codes.
+- Incorporation year.
+- Company classification codes.
+- LLPIN structure and validation rules.
+- Known exceptions and edge cases.
+
+Do not invent validation rules or assume every structurally correct number represents an existing registered company.
+
+Clearly distinguish:
+1. Format validation.
+2. Field-level validation.
+3. Actual MCA registration verification.
+
+Do not claim live MCA verification unless a genuine official data source or API is integrated.
+
+## 3. Technology Stack
+
+Prefer:
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+Use a lightweight architecture that can be hosted free on GitHub Pages, Netlify or Vercel.
+
+Avoid unnecessary backend complexity. Explain if you believe a backend is genuinely required.
+
+## 4. UI/UX Design
+
+Design this as if it were going live on FileSure tomorrow.
+
+The interface should look like a premium financial/legal SaaS product.
+
+Design requirements:
+- Clean, modern and professional appearance.
+- White or subtle off-white background.
+- Navy/charcoal typography.
+- Restrained blue and green accents.
+- Excellent typography and spacing.
+- Professional dashboard-style layout.
+- Responsive on mobile, tablet and desktop.
+- Clear visual hierarchy.
+- Accessible buttons and form controls.
+- Smooth but subtle interactions.
+
+Include:
+- Application heading and short description.
+- Large multiline input area.
+- Placeholder showing sample CIN and LLPIN entries.
+- Validate button.
+- Clear button.
+- Load sample data button.
+- Summary cards showing total, valid and invalid entries.
+- Results table with appropriate columns.
+- Clear visual indicators for valid and invalid records.
+- Copy results functionality.
+- Download CSV functionality.
+- Helpful empty states and loading/processing feedback.
+
+Do not make the UI look like a generic AI-generated dashboard.
+
+## 5. Validation Engine
+
+Implement proper validation using separate functions.
+
+Suggested flow:
+1. Normalize input by trimming whitespace and converting to uppercase.
+2. Handle empty lines.
+3. Detect CIN or LLPIN.
+4. Validate overall structure.
+5. Validate individual fields.
+6. Decode information only when the relevant fields are valid.
+7. Return detailed and understandable error messages.
+
+Handle:
+- Incorrect length.
+- Invalid characters.
+- Incorrect state codes.
+- Invalid year.
+- Unsupported company type codes.
+- Incorrect LLPIN format.
+- Lowercase inputs.
+- Duplicate entries.
+- Blank lines.
+- Very large input lists.
+- Mixed CIN and LLPIN entries.
+- Unexpected spaces and special characters.
+
+Do not silently discard invalid entries.
+
+Avoid false positives. Use explicit documented rules and explain any assumptions.
+
+## 6. Code Quality
+
+Organize the project into separate files:
+
+cin-checker/
+  index.html
+  style.css
+  script.js
+  README.md
+  ai-chats/
+
+Requirements:
+- Clean and readable code.
+- Modular JavaScript functions.
+- Meaningful variable names.
+- No unnecessary dependencies.
+- No hardcoded claims of official registration.
+- Proper error handling.
+- No console errors.
+- Security-conscious handling of user input.
+- Comments explaining important validation decisions.
+
+## 7. Testing
+
+Create a comprehensive test plan.
+
+Test:
+- Known valid-format CIN examples.
+- Known valid-format LLPIN examples.
+- Incorrect lengths.
+- Invalid state codes.
+- Invalid years.
+- Invalid company type codes.
+- Lowercase input.
+- Empty input.
+- Multiple entries.
+- Duplicate entries.
+- Very long input.
+- Special characters.
+
+Clearly identify which tests are based on documented rules and which are illustrative examples.
+
+Do not invent real company registration records.
+
+## 8. GitHub and Deployment
+
+Provide:
+- Complete source code.
+- Professional README.md.
+- Project description.
+- Features.
+- Technology stack.
+- How to run locally.
+- Architecture explanation.
+- Validation logic explanation.
+- Known limitations.
+- Deployment instructions for a free hosting platform.
+- Git commands to publish the repository.
+
+## 9. Interview Preparation
+
+I will have to demonstrate this project in a live technical interview.
+
+Help me understand:
+- How the application works.
+- How input travels through the application.
+- Why each technology was selected.
+- Why the validation rules are implemented this way.
+- What edge cases I considered.
+- What limitations exist.
+- How I used AI and verified its output.
+
+Do not write a fake story about AI mistakes. If an actual mistake occurs during development, help me understand and document it honestly.
+
+## 10. Important Instructions
+
+Work with me step by step.
+
+First, research and present the CIN/LLPIN specifications, including reliable sources and uncertainties.
+
+Second, propose the architecture.
+
+Third, build the complete application.
+
+Fourth, test and debug it.
+
+Fifth, improve the design and prepare deployment.
+
+Do not rush into coding before understanding the official formats.
+
+When generating code, provide complete file contents and exact filenames. Do not give incomplete snippets or leave TODO placeholders for essential functionality.
+
+Prioritize correctness, usability, visual quality and maintainability.
+
+The final result should be good enough to present as a real product to FileSure's engineering team.
